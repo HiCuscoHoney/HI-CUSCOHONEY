@@ -217,6 +217,13 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
 .hch .jars{width:122%;margin-left:-11%;max-width:none}
 }
 @media(max-width:380px){.hch .hero h1{font-size:2.2rem}.hch .nm{font-size:1.05rem}}
+
+/* PRECIOS Y NO DISPONIBLE */
+.hch .pr{display:inline-block;margin:6px 0 2px;padding:4px 18px;border-radius:999px;font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:1.55rem;color:#1a1007;background:linear-gradient(135deg,#f3bf4a,var(--amb));box-shadow:0 6px 16px rgba(229,165,46,.3);transition:transform .3s}
+.hch .card:hover .pr{transform:scale(1.08) rotate(-2deg)}
+.hch .btn.nd{cursor:not-allowed;background:rgba(246,232,204,.08);border:2px dashed rgba(229,165,46,.5);color:#cdb78e;box-shadow:none;animation:none}
+.hch .btn.nd::after{display:none}
+.hch .btn.nd:hover{transform:none}
 </style>
 
 </head>
@@ -256,9 +263,9 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
   <h2 class="rv">Nuestras mieles</h2>
   <p class="sub rv">Misma miel pura de floración silvestre en tres tamaños, en frascos con forma de colmena.</p>
   <div class="cards">
-   <article class="card rv"><img loading="lazy" src="img/miel-250.webp" alt="Frasco de miel 250 g"><h3>250 g</h3><p>Ideal para probarla o regalarla.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20250%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
-   <article class="card rv"><img loading="lazy" src="img/miel-500.webp" alt="Frasco de miel 500 g"><h3>500 g</h3><p>El tamaño para el desayuno de cada día.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20500%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
-   <article class="card rv"><img loading="lazy" src="img/miel-1kg.webp" alt="Frasco de miel 1000 g"><h3>1000 g</h3><p>Para toda la familia y para cocinar.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%201000%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
+   <article class="card rv"><img loading="lazy" src="img/miel-250.webp" alt="Frasco de miel 250 g"><h3>250 g</h3><div class="pr">S/ 9</div><p>Ideal para probarla o regalarla.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20250%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
+   <article class="card rv"><img loading="lazy" src="img/miel-500.webp" alt="Frasco de miel 500 g"><h3>500 g</h3><div class="pr">S/ 18</div><p>El tamaño para el desayuno de cada día.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20500%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
+   <article class="card rv"><img loading="lazy" src="img/miel-1kg.webp" alt="Frasco de miel 1000 g"><h3>1000 g</h3><div class="pr">S/ 35</div><p>Para toda la familia y para cocinar.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%201000%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
   </div>
  </div>
 </section>
@@ -271,7 +278,7 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
     <h2>Panal de abeja con miel</h2>
     <p>El panal tal como lo construyen las abejas, con la miel todavía dentro. Se presenta en una caja de cartón kraft con ventana para que veas lo que llevas.</p>
     <ul><li>500 g</li><li>100% natural</li><li>Directo de la naturaleza</li></ul>
-    <a class="btn b1" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20el%20panal%20con%20miel" target="_blank" rel="noopener">Pedir panal</a>
+    <span class="btn nd" aria-disabled="true">No disponible por ahora</span>
    </div>
   </div>
   <div class="row rev" id="polen">
@@ -280,7 +287,7 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
     <h2>Polen de abeja</h2>
     <p>Gránulos de polen recogidos por las abejas, ricos en nutrientes, vitaminas y minerales. Lo puedes sumar a tu yogur, tus batidos o tu avena.</p>
     <ul><li>250 g</li><li>Sin conservantes</li><li>Sin aditivos</li></ul>
-    <a class="btn b1" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20polen%20de%20abeja" target="_blank" rel="noopener">Pedir polen</a>
+    <span class="btn nd" aria-disabled="true">No disponible por ahora</span>
    </div>
   </div>
  </div>
@@ -341,7 +348,7 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
    <details><summary>¿Cuánto dura y cómo la guardo?</summary><p>La fecha de vencimiento está indicada en la tapa. Guárdala bien cerrada, en un lugar fresco y seco; no necesita refrigeración.</p></details>
    <details><summary>¿Tienen registro sanitario?</summary><p>Sí. Cada frasco lleva el registro SENASA N°41NK-LN17740 en la etiqueta.</p></details>
    <details><summary>¿Dónde se produce?</summary><p>Se produce y se envasa en San Sebastián, Cusco, por EDECOR E.I.R.L., bajo la marca API Cusco.</p></details>
-   <details><summary>¿Cómo hago mi pedido?</summary><p>Escríbenos por WhatsApp con el producto y el tamaño que quieres: miel de 250 g, 500 g o 1000 g, panal de 500 g o polen de 250 g. Te confirmamos precio y disponibilidad.</p></details>
+   <details><summary>¿Cómo hago mi pedido?</summary><p>Escríbenos por WhatsApp con el producto y el tamaño que quieres: miel de 250 g (S/ 9), 500 g (S/ 18) o 1000 g (S/ 35). El panal y el polen no están disponibles por ahora. Te confirmamos la disponibilidad al responderte.</p></details>
    <details><summary>¿Hacen envíos?</summary><p>Escríbenos por WhatsApp con tu ciudad y te confirmamos si llegamos a tu zona, cuánto cuesta y cuánto demora.</p></details>
   </div>
  </div>
