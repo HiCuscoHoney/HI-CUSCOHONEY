@@ -224,6 +224,28 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
 .hch .btn.nd{cursor:not-allowed;background:rgba(246,232,204,.08);border:2px dashed rgba(229,165,46,.5);color:#cdb78e;box-shadow:none;animation:none}
 .hch .btn.nd::after{display:none}
 .hch .btn.nd:hover{transform:none}
+
+/* NAVIDAD */
+.hch{--rojo:#b3202a;--pino:#14452f}
+.hch .xbar{text-align:center;padding:9px 16px;font-weight:700;font-size:.92rem;color:#fff3d3;background:linear-gradient(90deg,#8f1620,var(--rojo) 45%,var(--pino));border-bottom:4px solid;border-image:repeating-linear-gradient(135deg,#fff3d3 0 9px,var(--rojo) 9px 18px) 1}
+.hch .hero{padding-top:58px;background:radial-gradient(55% 70% at 74% 48%,rgba(229,165,46,.4),transparent 70%),radial-gradient(45% 55% at 0% 100%,rgba(179,32,42,.42),transparent 70%),radial-gradient(40% 50% at 40% 0%,rgba(22,110,66,.4),transparent 70%),#0c0805}
+.hch .snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;display:block}
+.hch .snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.85;filter:blur(.4px);animation:nv linear infinite}
+@keyframes nv{to{transform:translate(var(--dx),var(--h))}}
+.hch .lights{position:absolute;top:0;left:0;right:0;height:46px;z-index:5;display:flex;justify-content:space-around;pointer-events:none;border-top:2px solid rgba(255,243,211,.25)}
+.hch .lights span{display:block;width:11px;height:17px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:tw 2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.35;box-shadow:0 0 4px 1px var(--c)}}
+.hch .holly{display:block;width:58px;height:38px;margin-bottom:8px;animation:zum 4s ease-in-out infinite}
+.hch .cta .holly{margin-bottom:10px}
+.hch .pr{background:linear-gradient(135deg,#d3303a,#8f1620);color:#fff3d3;box-shadow:0 6px 16px rgba(179,32,42,.45)}
+.hch .card{position:relative;overflow:hidden}
+.hch .card::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(135deg,var(--rojo) 0 10px,#f6e8cc 10px 20px)}
+.hch .dark{background:radial-gradient(50% 50% at 15% 25%,rgba(22,110,66,.32),transparent 70%),radial-gradient(50% 50% at 90% 85%,rgba(179,32,42,.32),transparent 70%),#0c0805}
+.hch .faqs{background:radial-gradient(45% 50% at 10% 20%,rgba(179,32,42,.3),transparent 70%),radial-gradient(45% 50% at 95% 90%,rgba(22,110,66,.32),transparent 70%),#0c0805}
+.hch .info{background:radial-gradient(50% 60% at 85% 10%,rgba(22,110,66,.28),transparent 70%),radial-gradient(40% 50% at 5% 90%,rgba(179,32,42,.22),transparent 70%),#140d07}
+.hch footer{border-top:4px solid;border-image:repeating-linear-gradient(135deg,#fff3d3 0 9px,var(--rojo) 9px 18px) 1}
+.hch .xf{text-align:center;margin-top:26px;color:var(--gold);font-weight:700}
+@media(prefers-reduced-motion:reduce){.hch .snow{display:none}}
 </style>
 
 </head>
@@ -233,8 +255,11 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
 <symbol id="hd" viewBox="0 0 20 30"><path d="M10 0C10 0 1 13 1 20a9 9 0 0 0 18 0C19 13 10 0 10 0Z" fill="currentColor"/></symbol>
 <symbol id="hb" viewBox="0 0 60 60"><ellipse cx="17" cy="22" rx="14" ry="7" transform="rotate(-25 17 22)" fill="currentColor"/><ellipse cx="43" cy="22" rx="14" ry="7" transform="rotate(25 43 22)" fill="currentColor"/><ellipse cx="30" cy="38" rx="9" ry="16" fill="currentColor"/><circle cx="30" cy="18" r="6" fill="currentColor"/><path d="M21 35h18M21 42h18" stroke="#0c0805" stroke-width="2.6"/><path d="M27 13l-5-8M33 13l5-8" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol>
 <symbol id="hm" viewBox="0 0 300 80"><path d="M0 78 60 62 95 67 140 32 160 14 176 6 198 22 214 40 240 54 300 78M140 32 150 44 138 56 160 64M176 6 182 30 176 50M95 67 120 58 138 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="hh" viewBox="0 0 60 40"><path d="M30 24C18 24 8 18 4 6c14-2 24 4 26 18Z" fill="#2f8f55"/><path d="M30 24C42 24 52 18 56 6c-14-2-24 4-26 18Z" fill="#1f6e40"/><circle cx="30" cy="27" r="5" fill="#d3303a"/><circle cx="23" cy="31" r="4.5" fill="#b3202a"/><circle cx="37" cy="31" r="4.5" fill="#b3202a"/></symbol>
 </defs></svg>
+<div class="xbar">🎄 Navidad con sabor a miel · Endulza tus fiestas con Hi! Cusco Honey ❄️</div>
 <header class="hero">
+ <div class="lights" aria-hidden="true"></div><span class="snow" aria-hidden="true"></span>
  <span class="bee" style="top:18%" aria-hidden="true">🐝</span><span class="bee" style="top:62%;animation-delay:-7s;animation-duration:19s" aria-hidden="true">🐝</span>
  <svg class="mtn" viewBox="0 0 300 80" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><use href="#hm"/></svg>
  <div class="w">
@@ -244,8 +269,8 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
   </nav>
   <div class="hg" id="top">
    <div>
-    <h1>Miel que sabe a los Andes</h1>
-    <p class="l">Miel de abeja de floración silvestre, producida y envasada en Cusco. Sin nada añadido, directo de la colmena a tu mesa.</p>
+    <h1>Navidad con sabor a los Andes</h1>
+    <p class="l">Esta Navidad regala dulzura de verdad: miel de abeja de floración silvestre, producida y envasada en Cusco, sin nada añadido.</p>
     <div class="bs"><a class="btn b1" href="#mieles">Ver nuestras mieles</a><a class="btn b2" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20pedir%20miel%20Hi!%20Cusco%20Honey" target="_blank" rel="noopener">Escríbenos</a></div>
    </div>
    <div class="jars">
@@ -260,8 +285,8 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
 <section class="kraft" id="mieles">
  <svg class="drip" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="1"><stop offset="0" stop-color="#a9631a"/><stop offset=".5" stop-color="#e5a52e"/><stop offset="1" stop-color="#b8731f"/></linearGradient></defs><path fill="url(#hg)" d="M0 0H1440V30L1330 30C1322 30 1322 92 1304 92C1286 92 1290 30 1270 30L1120 30C1112 30 1112 130 1092 130C1072 130 1076 30 1060 30L900 30C893 30 893 76 877 76C861 76 865 30 850 30L650 30C642 30 642 110 624 110C606 110 610 30 590 30L420 30C412 30 412 70 397 70C382 70 386 30 370 30L180 30C172 30 172 120 152 120C132 120 136 30 120 30L0 30Z"/></svg>
  <div class="w">
-  <h2 class="rv">Nuestras mieles</h2>
-  <p class="sub rv">Misma miel pura de floración silvestre en tres tamaños, en frascos con forma de colmena.</p>
+  <svg class="holly" aria-hidden="true"><use href="#hh"/></svg><h2 class="rv">Nuestras mieles</h2>
+  <p class="sub rv">Misma miel pura de floración silvestre en tres tamaños, ideal para regalar o endulzar la cena navideña.</p>
   <div class="cards">
    <article class="card rv"><img loading="lazy" src="img/miel-250.webp" alt="Frasco de miel 250 g"><h3>250 g</h3><div class="pr">S/ 10</div><p>Ideal para probarla o regalarla.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20250%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
    <article class="card rv"><img loading="lazy" src="img/miel-500.webp" alt="Frasco de miel 500 g"><h3>500 g</h3><div class="pr">S/ 18</div><p>El tamaño para el desayuno de cada día.</p><a class="btn" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20miel%20de%20500%20g" target="_blank" rel="noopener">Pedir este frasco</a></article>
@@ -348,16 +373,16 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
    <details><summary>¿Cuánto dura y cómo la guardo?</summary><p>La fecha de vencimiento está indicada en la tapa. Guárdala bien cerrada, en un lugar fresco y seco; no necesita refrigeración.</p></details>
    <details><summary>¿Tienen registro sanitario?</summary><p>Sí. Cada frasco lleva el registro SENASA N°41NK-LN17740 en la etiqueta.</p></details>
    <details><summary>¿Dónde se produce?</summary><p>Se produce y se envasa en San Sebastián, Cusco, por EDECOR E.I.R.L., bajo la marca API Cusco.</p></details>
-   <details><summary>¿Cómo hago mi pedido?</summary><p>Escríbenos por WhatsApp con el producto y el tamaño que quieres: miel de 250 g (S/ 9), 500 g (S/ 18) o 1000 g (S/ 35). El panal y el polen no están disponibles por ahora. Te confirmamos la disponibilidad al responderte.</p></details>
+   <details><summary>¿Cómo hago mi pedido?</summary><p>Escríbenos por WhatsApp con el producto y el tamaño que quieres: miel de 250 g (S/ 10), 500 g (S/ 18) o 1000 g (S/ 35). El panal y el polen no están disponibles por ahora. Te confirmamos la disponibilidad al responderte.</p></details>
    <details><summary>¿Hacen envíos?</summary><p>Escríbenos por WhatsApp con tu ciudad y te confirmamos si llegamos a tu zona, cuánto cuesta y cuánto demora.</p></details>
   </div>
  </div>
 </section>
 
 <div class="ctaw" id="pedir">
- <div class="cta rv">
+ <div class="cta rv"><span class="snow" aria-hidden="true"></span>
   <div>
-   <h2>Del panal a tu mesa</h2>
+   <svg class="holly" aria-hidden="true"><use href="#hh"/></svg><h2>Regala dulzura esta Navidad</h2>
    <p>Cuéntanos qué tamaño quieres y te respondemos por WhatsApp con precio y envío. Nuestro número: <b>960 776 697</b>.</p>
    <a class="btn b3" href="https://wa.me/51960776697?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Hi!%20Cusco%20Honey" target="_blank" rel="noopener">Hacer mi pedido por WhatsApp</a>
   </div>
@@ -375,12 +400,17 @@ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
    <small>No suministrar a niños menores de 1 año. Mantener en lugar fresco y seco. No apto para personas con alergias a productos de la colmena.</small>
   </div>
  </div>
+<p class="xf">🎄 Felices fiestas de parte de Hi! Cusco Honey ❄️</p>
 </footer>
 </div>
 
 <script>
 (function(){var e=document.querySelectorAll('.hch .rv');if(!('IntersectionObserver' in window)){e.forEach(function(x){x.classList.add('on')});return}
 var o=new IntersectionObserver(function(l){l.forEach(function(i){if(i.isIntersecting){i.target.classList.add('on');o.unobserve(i.target)}})},{threshold:.15});e.forEach(function(x){o.observe(x)})})();
+</script>
+<script>
+(function(){var l=document.querySelector('.hch .lights');if(l){var c=['#e63946','#f3bf4a','#2fb36a','#fff3d3'];for(var i=0;i<26;i++){var b=document.createElement('span');b.style.cssText='--c:'+c[i%4]+';animation-delay:'+(i%4*.5)+'s;margin-top:'+(i%2?6:20)+'px';l.appendChild(b)}}
+document.querySelectorAll('.hch .snow').forEach(function(el){var h=(el.parentNode.offsetHeight||700)+30,n=el.parentNode.classList.contains('cta')?22:42;for(var i=0;i<n;i++){var f=document.createElement('i'),z=2+Math.random()*4;f.style.cssText='left:'+Math.random()*100+'%;width:'+z+'px;height:'+z+'px;opacity:'+(.4+Math.random()*.5)+';animation-duration:'+(7+Math.random()*9)+'s;animation-delay:-'+Math.random()*12+'s;--dx:'+(Math.random()*80-40)+'px;--h:'+h+'px';el.appendChild(f)}})})();
 </script>
 </body>
 </html>
